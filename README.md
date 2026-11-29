@@ -1,6 +1,11 @@
 # Road Traffic Accident Severity Analysis
 
-**Authors:** DELAVAULT Adrien; [second author: surname, first name]
+## Authors
+
+- DELAVAULT Adrien
+- BERNAGE Jules
+
+Group: TD6
 
 **Prerequisites:** SSPCloud Onyxia, Jupyter-pyspark (chart 3.2.10, observed Spark 4.3.0), Python, s3fs, S3 credentials injected by Onyxia, DuckDB (installed in notebook).
 
