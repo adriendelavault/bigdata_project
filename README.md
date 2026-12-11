@@ -22,4 +22,4 @@ Bucket d'origine : `adriendlvt`. Préfixes : `bigdata_project/raw/RTA Dataset.cs
 4. Contrôler 12 316 lignes, 1 901 accidents graves ou mortels et 59 lignes analytiques. Les écritures en mode overwrite remplacent uniquement les résultats traités. Le benchmark local nécessite Spark en mode local.
 5. Pour reproduire les graphiques depuis les résultats archivés : `python -m pip install matplotlib` puis `python src/graphiques.py` depuis la racine du dépôt.
 
-Les captures originales du 29/11/2026 sont dans `evidence/`. Les résultats agrégés archivés sont dans `figures/`. Le notebook public a été nettoyé de ses sorties et rendu configurable après l'exécution initiale ; cette adaptation n'a pas été réexécutée sur Onyxia.
+
